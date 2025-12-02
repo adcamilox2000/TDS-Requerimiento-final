@@ -26,7 +26,7 @@ python test_model.py
 # Salón de clases (30 personas, 10 mesas, 2 salidas)
 python run_simulation.py --scenario classroom
 
-# Restaurante (109 personas, 18 mesas, 2 salidas)
+# Restaurante (24 personas, 18 mesas, 2 salidas)
 python run_simulation.py --scenario restaurant
 
 

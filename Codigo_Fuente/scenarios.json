@@ -25,7 +25,7 @@
     "name": "Restaurante",
     "rows": 18,
     "cols": 28,
-    "pedestrians": 109,
+    "pedestrians": 24,
     "exits": [
       {"id": 0, "positions": [[17, 8]]},
       {"id": 1, "positions": [[0, 19]]}
